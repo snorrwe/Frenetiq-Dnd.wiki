@@ -1,8 +1,0 @@
-# Interface ContainerOptions
-### Extends* [CoreOptions](_core_model_core_options_.coreoptions.html)
-## Index### Properties* [areChildrenDraggable](_core_model_container_options_.containeroptions.html#arechildrendraggable)* [enabledContainers](_core_model_container_options_.containeroptions.html#enabledcontainers)* [isCloningDisabled](_core_model_container_options_.containeroptions.html#iscloningdisabled)* [isDisabled](_core_model_container_options_.containeroptions.html#isdisabled)## Properties### Optional areChildrenDraggable: boolean
-* Defined in [core/model/container.options.ts:4](https://github.com/snorrwe/Frenetiq-Dnd/blob/ea0a27a/src/core/model/container.options.ts#L4)### Optional enabledContainers: [key: string]: boolean
-* Inherited from [CoreOptions](_core_model_core_options_.coreoptions.html).[enabledContainers](_core_model_core_options_.coreoptions.html#enabledcontainers)* Defined in [core/model/core.options.ts:3](https://github.com/snorrwe/Frenetiq-Dnd/blob/ea0a27a/src/core/model/core.options.ts#L3)### Optional isCloningDisabled: boolean
-* Defined in [core/model/container.options.ts:5](https://github.com/snorrwe/Frenetiq-Dnd/blob/ea0a27a/src/core/model/container.options.ts#L5)### Optional isDisabled: boolean
-* Inherited from [CoreOptions](_core_model_core_options_.coreoptions.html).[isDisabled](_core_model_core_options_.coreoptions.html#isdisabled)* Defined in [core/model/core.options.ts:2](https://github.com/snorrwe/Frenetiq-Dnd/blob/ea0a27a/src/core/model/core.options.ts#L2)
-Generated using [TypeDoc](http://typedoc.io)

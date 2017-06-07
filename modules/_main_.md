@@ -1,3 +1,0 @@
-# External module "main"
-## Index### Functions* [main](_main_.html#main)## Functions### main(): Promise<NgModuleRef<[AppModule](../classes/_app_app_module_.appmodule.html)>>  * Defined in [main.ts:10](https://github.com/snorrwe/Frenetiq-Dnd/blob/ea0a27a/src/main.ts#L10)#### Returns: Promise<NgModuleRef<[AppModule](../classes/_app_app_module_.appmodule.html)>>
-	Generated using [TypeDoc](http://typedoc.io)

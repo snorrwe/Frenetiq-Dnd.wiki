@@ -24,3 +24,16 @@ myOptions = {
             containerTags: {"container1": true, "container2": false}
          }
          ```
+### dragModel
+DragModel lets you pass data via the drag events.
+
+```html
+<div frenetiq-draggable [dragModel]="'Hello world!'"></div>
+```
+```js
+dragService
+    .onDragStart()
+    .subscribe(draggable => {
+        console.log(draggable.model);
+    });
+```

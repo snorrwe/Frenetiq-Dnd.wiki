@@ -37,3 +37,13 @@ dragService
         console.log(draggable.model);
     });
 ```
+### parent
+Parent is a special kind of data. _ContainerDirectives_ will check on drop if they are the _parent_ and behave accordingly.
+```html
+<div #myContainer="frenetiq-container" (onChildDrop)="/*Do something when a child is dropped*/">
+    <p frenetiq-draggable [parent]="myContainer">Child 1</p>
+    <p frenetiq-draggable [parent]="myContainer">Child 2</p>
+</div>
+```
+## Output
+### __*TBA*__

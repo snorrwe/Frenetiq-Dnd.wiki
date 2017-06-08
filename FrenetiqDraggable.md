@@ -9,10 +9,10 @@
     * onDragStart:  EventEmitter<Draggable>;
     * onDragEnd:  EventEmitter<Draggable>;
 * Properties
-    * nativeElement: HTMLElements
+    * nativeElement: HTMLElement;
 * Methods
-    * startDrag: (event: DragEvent) => void
-    * endDrag: () => void
+    * startDrag: (event: DragEvent) => void;
+    * endDrag: () => void;
 
 ## Inputs
 ### options`

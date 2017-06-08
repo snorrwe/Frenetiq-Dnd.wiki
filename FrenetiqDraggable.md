@@ -1,1 +1,26 @@
-# TBA
+# DraggableDirective
+
+## Inputs
+### options`
+Options let you customize basic the basic functionality of a *draggable*
+* Example
+```html
+<div frenetiq-draggable [options]="myOptions"></div>
+```
+```js
+//Inside the component...
+myOptions = {
+    isDisabled: true //Disable this draggable for now
+}
+```
+* Interface 
+    * `isDisabled: boolean` Used to disable dragging on a draggable item.
+    * `containerTags?: {[key: string]: boolean}` Used to describe which containers are valid drop targets
+        * A _Draggable_ can have multiple enabled _tags_
+        * Multiple _Containers_ can have the same _tag_ and one _Container_ may also have multiple _tags_
+         ```js
+         //Enable dropping into "container1" but disable dropping into "container2"
+         {
+            containerTags: {"container1": true, "container2": false}
+         }
+         ```

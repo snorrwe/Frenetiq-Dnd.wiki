@@ -1,5 +1,19 @@
 # DraggableDirective
 
+## Interface
+* Inputs
+    * options: DraggableOptions;
+    * dragModel: any;
+    * parent: any;
+* Outputs
+    * onDragStart:  EventEmitter<Draggable>;
+    * onDragEnd:  EventEmitter<Draggable>;
+* Properties
+    * nativeElement: HTMLElements
+* Methods
+    * startDrag: (event: DragEvent) => void
+    * endDrag: () => void
+
 ## Inputs
 ### options`
 Options let you customize basic the basic functionality of a *draggable*

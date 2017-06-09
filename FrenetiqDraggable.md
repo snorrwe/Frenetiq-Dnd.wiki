@@ -16,7 +16,7 @@
 
 ## Inputs
 ### options`
-Options let you customize basic the basic functionality of a *draggable*
+Options let you customize the basic functionality of a *draggable*
 * Example
 ```html
 <div frenetiq-draggable [options]="myOptions"></div>

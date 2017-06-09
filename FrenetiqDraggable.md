@@ -15,7 +15,7 @@
     * endDrag: () => void;
 
 ## Inputs
-### options`
+### options
 Options let you customize the basic functionality of a *draggable*
 * Example
 ```html

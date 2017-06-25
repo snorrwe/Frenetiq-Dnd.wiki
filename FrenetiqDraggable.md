@@ -60,4 +60,13 @@ Parent is a special kind of data. _ContainerDirectives_ will check on drop if th
 </div>
 ```
 ## Output
-### __*TBA*__
+### onDragStart
+An event fired when the __element__ starts being dragged.
+```html
+<div frenetiq-draggable (onDragStart)="handleDragStart($event)">...</div>
+```
+### onDragEnd
+An event fired when the __element__ is released
+```html
+<div frenetiq-draggable (onDragEnd)="handleDragEnd($event)">...</div>
+```
